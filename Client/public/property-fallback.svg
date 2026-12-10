@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="250" y1="120" x2="550" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <path d="M400 130L230 260H275V370H525V260H570L400 130Z" stroke="url(#accent)" stroke-width="10" stroke-linejoin="round" fill="#1e293b"/>
+  <rect x="365" y="290" width="70" height="80" rx="6" fill="#334155" stroke="#6366f1" stroke-width="4"/>
+  <rect x="305" y="275" width="40" height="40" rx="4" fill="#38bdf8" fill-opacity="0.35"/>
+  <rect x="455" y="275" width="40" height="40" rx="4" fill="#38bdf8" fill-opacity="0.35"/>
+  <text x="400" y="425" fill="#94a3b8" font-family="Inter, sans-serif" font-size="22" font-weight="600" text-anchor="middle">HouseHunt Verified Property</text>
+</svg>
