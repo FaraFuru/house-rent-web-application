@@ -2,7 +2,9 @@ import multer from 'multer';
 import path from 'path';
 import fs from 'fs';
 
-const uploadDir = path.resolve('uploads');
+import os from 'os';
+
+const uploadDir = process.env.VERCEL ? path.join(os.tmpdir(), 'househunt-uploads') : path.resolve('uploads');
 if (!fs.existsSync(uploadDir)) {
   fs.mkdirSync(uploadDir, { recursive: true });
 }
