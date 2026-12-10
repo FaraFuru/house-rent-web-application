@@ -3,7 +3,7 @@
 ## Milestones
 
 ### Milestone 1: Project setup and configuration
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -42,11 +42,11 @@ After the installation of all the libraries, the package.json files for the fron
 After the installation of all the libraries, the package.json files for the backend looks like the one mentioned below.
 
 #### Tasks
-- [ ] **Environment Setup** (todo) — high priority
-- [ ] **Requirements Specification** (todo) — high priority
+- [x] **Environment Setup** (done) — high priority
+- [x] **Requirements Specification** (done) — high priority
 
 ### Milestone 2: Backend Development 
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -64,12 +64,12 @@ Add authentication: for this,
 You need to make a middleware folder and in that make authMiddleware.js file for the authentication of the projects and can use it.
 
 #### Tasks
-- [ ] **User Authentication System** (todo) — high priority
-- [ ] **Property Management APIs** (todo) — high priority
-- [ ] **Messaging & Communication Service** (todo) — medium priority
+- [x] **User Authentication System** (done) — high priority
+- [x] **Property Management APIs** (done) — high priority
+- [x] **Messaging & Communication Service** (done) — medium priority
 
 ### Milestone 3: Database Development
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -79,12 +79,12 @@ Also let’s see the detailed description for the schemas used in the database.
 For the connection of database use the code given below
 
 #### Tasks
-- [ ] **Schema Design** (todo) — high priority
-- [ ] **Database Implementation** (todo) — high priority
-- [ ] **Seed Data Generation** (todo) — low priority
+- [x] **Schema Design** (done) — high priority
+- [x] **Database Implementation** (done) — high priority
+- [x] **Seed Data Generation** (done) — low priority
 
 ### Milestone 4: Frontend Development
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -100,19 +100,19 @@ Integration with API endpoints.
 Implement data binding.
 
 #### Tasks
-- [ ] **User Interface Design** (todo) — high priority
-- [ ] **Core Feature Implementation** (todo) — high priority
-- [ ] **User Dashboard Development** (todo) — medium priority
+- [x] **User Interface Design** (done) — high priority
+- [x] **Core Feature Implementation** (done) — high priority
+- [x] **User Dashboard Development** (done) — medium priority
 
 ### Milestone 5: Project Implementation
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
 Finally, after finishing coding the projects we run the whole project to test it’s working process and look for bugs. Now, let’s have a final look at the working of our  Darshan Ease.
 
 #### Tasks
-- [ ] **System Integration** (todo) — high priority
-- [ ] **Quality Assurance & Testing** (todo) — high priority
-- [ ] **Deployment** (todo) — high priority
+- [x] **System Integration** (done) — high priority
+- [x] **Quality Assurance & Testing** (done) — high priority
+- [x] **Deployment** (done) — high priority
 
